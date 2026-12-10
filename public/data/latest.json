@@ -1,42 +1,42 @@
 {
   "psi": {
     "date": "2026-12-10",
-    "updatedTimestamp": "2026-12-10T22:00:39+08:00",
-    "timestamp": "2026-12-10T22:00:00+08:00",
+    "updatedTimestamp": "2026-12-10T23:00:41+08:00",
+    "timestamp": "2026-12-10T23:00:00+08:00",
     "readings": {
       "psi_twenty_four_hourly": {
-        "north": 36,
-        "south": 31,
-        "west": 37,
-        "east": 38,
+        "north": 37,
+        "south": 32,
+        "west": 38,
+        "east": 39,
         "central": 40
       },
       "no2_one_hour_max": {
-        "north": 28,
-        "south": 27,
-        "west": 33,
+        "north": 24,
+        "south": 28,
+        "west": 31,
         "east": 40,
-        "central": 22
+        "central": 19
       },
       "pm10_twenty_four_hourly": {
-        "north": 18,
-        "south": 14,
-        "west": 23,
-        "east": 22,
-        "central": 17
+        "north": 19,
+        "south": 15,
+        "west": 24,
+        "east": 23,
+        "central": 18
       },
       "pm25_twenty_four_hourly": {
         "north": 9,
-        "south": 7,
+        "south": 8,
         "west": 9,
         "east": 9,
         "central": 10
       },
       "so2_twenty_four_hourly": {
-        "north": 5,
+        "north": 4,
         "south": 2,
         "west": 4,
-        "east": 3,
+        "east": 2,
         "central": 2
       },
       "co_eight_hour_max": {
@@ -44,41 +44,41 @@
         "south": 0,
         "west": 0,
         "east": 0,
-        "central": 0
+        "central": 1
       },
       "o3_eight_hour_max": {
-        "north": 24,
-        "south": 13,
-        "west": 13,
-        "east": 14,
-        "central": 14
+        "north": 20,
+        "south": 10,
+        "west": 10,
+        "east": 11,
+        "central": 11
       },
       "co_sub_index": {
-        "north": 6,
+        "north": 7,
         "south": 3,
         "west": 3,
-        "east": 4,
+        "east": 5,
         "central": 5
       },
       "o3_sub_index": {
-        "north": 10,
-        "south": 5,
-        "west": 6,
-        "east": 6,
-        "central": 6
+        "north": 8,
+        "south": 4,
+        "west": 4,
+        "east": 5,
+        "central": 5
       },
       "pm10_sub_index": {
-        "north": 18,
-        "south": 14,
-        "west": 23,
-        "east": 22,
-        "central": 17
+        "north": 19,
+        "south": 15,
+        "west": 24,
+        "east": 23,
+        "central": 18
       },
       "pm25_sub_index": {
-        "north": 36,
-        "south": 31,
-        "west": 37,
-        "east": 38,
+        "north": 37,
+        "south": 32,
+        "west": 38,
+        "east": 39,
         "central": 40
       },
       "so2_sub_index": {
@@ -92,19 +92,26 @@
   },
   "pm25": {
     "date": "2026-12-10",
-    "updatedTimestamp": "2026-12-10T22:00:39+08:00",
-    "timestamp": "2026-12-10T22:00:00+08:00",
+    "updatedTimestamp": "2026-12-10T23:00:42+08:00",
+    "timestamp": "2026-12-10T23:00:00+08:00",
     "readings": {
       "pm25_one_hourly": {
-        "north": 11,
-        "south": 13,
-        "west": 9,
+        "north": 17,
+        "south": 11,
+        "west": 11,
         "east": 14,
-        "central": 11
+        "central": 12
       }
     }
   },
   "news": [
+    {
+      "title": "Palm oil producers Bumitama Agri, Golden Agri say NEA is probing them over possible haze-related offences",
+      "url": "https://www.channelnewsasia.com/singapore/nea-haze-offence-bumitama-agri-golden-agri-6706001",
+      "source": "CNA",
+      "publishedAt": null,
+      "category": "singapore"
+    },
     {
       "title": "Commentary: How Singapore should respond to recent challenges to its national sovereignty",
       "url": "https://www.channelnewsasia.com/commentary/singapore-nvidia-megaspeed-chips-tariffs-cpf-haze-6682131",
@@ -188,27 +195,10 @@
       "source": "CNA",
       "publishedAt": null,
       "category": "singapore"
-    },
-    {
-      "title": "No need for more PM2.5 forecasts as too many indicators may confuse public: Grace Fu",
-      "url": "https://www.channelnewsasia.com/singapore/haze-psi-pm25-nea-parliament-6515336",
-      "source": "CNA",
-      "publishedAt": null,
-      "category": "singapore"
     }
   ],
   "history": {
     "psi": [
-      {
-        "timestamp": "2026-12-02T23:00:00+08:00",
-        "values": {
-          "central": 48,
-          "east": 47,
-          "north": 39,
-          "south": 43,
-          "west": 52
-        }
-      },
       {
         "timestamp": "2026-12-03T00:00:00+08:00",
         "values": {
@@ -2118,19 +2108,19 @@
           "east": 38,
           "central": 40
         }
+      },
+      {
+        "timestamp": "2026-12-10T23:00:00+08:00",
+        "values": {
+          "north": 37,
+          "south": 32,
+          "west": 38,
+          "east": 39,
+          "central": 40
+        }
       }
     ],
     "pm25": [
-      {
-        "timestamp": "2026-12-02T23:00:00+08:00",
-        "values": {
-          "central": 10,
-          "east": 12,
-          "north": 7,
-          "south": 12,
-          "west": 6
-        }
-      },
       {
         "timestamp": "2026-12-03T00:00:00+08:00",
         "values": {
@@ -4040,61 +4030,71 @@
           "east": 14,
           "central": 11
         }
+      },
+      {
+        "timestamp": "2026-12-10T23:00:00+08:00",
+        "values": {
+          "north": 17,
+          "south": 11,
+          "west": 11,
+          "east": 14,
+          "central": 12
+        }
       }
     ]
   },
-  "generatedAt": "2026-12-10T22:05:02.111665+08:00",
-  "nextUpdateAt": "2026-12-10T23:05:00+08:00",
+  "generatedAt": "2026-12-10T23:05:02.455184+08:00",
+  "nextUpdateAt": "2026-12-11T00:05:00+08:00",
   "sources": {
+    "psi": {
+      "ok": true,
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00"
+    },
     "pm25": {
       "ok": true,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00"
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00"
     },
     "news": {
       "ok": true,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00"
-    },
-    "psi": {
-      "ok": true,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00"
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00"
     },
     "history_psi_2026-12-10": {
       "ok": true,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00"
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00"
     },
     "history_pm25_2026-12-10": {
       "ok": true,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00"
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00"
     },
     "history_psi_2026-12-09": {
       "ok": true,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00"
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00"
     },
     "history_pm25_2026-12-09": {
       "ok": true,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00"
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00"
     },
     "cna": {
       "ok": true,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00"
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00"
     },
     "advisories": {
       "ok": false,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00",
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00",
       "error": "HTTPError"
     },
     "forecast_weather": {
       "ok": true,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00"
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00"
     },
     "forecast_nea": {
       "ok": false,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00",
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00",
       "error": "ValueError"
     },
     "forecast_model": {
       "ok": true,
-      "checkedAt": "2026-12-10T22:05:02.111665+08:00"
+      "checkedAt": "2026-12-10T23:05:02.455184+08:00"
     }
   },
   "errors": [
@@ -4148,30 +4148,30 @@
   ],
   "forecast": {
     "targetDate": "2026-12-11",
-    "issuedAt": "2026-12-10T22:05:02.111665+08:00",
+    "issuedAt": "2026-12-10T23:05:02.455184+08:00",
     "psi": {
-      "low": 25,
+      "low": 26,
       "high": 34
     },
     "regions": {
-      "north": 31,
-      "south": 25,
-      "east": 31,
-      "west": 33,
+      "north": 32,
+      "south": 26,
+      "east": 32,
+      "west": 34,
       "central": 34
     },
     "confidence": "low",
     "official": null,
     "trend": {
-      "low": 20,
-      "high": 28,
-      "change24h": -17
+      "low": 22,
+      "high": 30,
+      "change24h": -15
     },
     "model": {
-      "low": 30,
+      "low": 31,
       "high": 44,
       "pm25": 9,
-      "bias": 0.68
+      "bias": 0.69
     },
     "weather": {
       "date": "2026-12-11",
@@ -4217,7 +4217,6 @@
     },
     "hourly": {
       "times": [
-        "2026-12-10T23",
         "2026-12-11T00",
         "2026-12-11T01",
         "2026-12-11T02",
@@ -4245,12 +4244,11 @@
       ],
       "regions": {
         "north": [
-          20,
           22,
-          22,
+          23,
           22,
           18,
-          12,
+          13,
           8,
           6,
           5,
@@ -4272,19 +4270,18 @@
           15
         ],
         "south": [
-          7,
+          8,
+          8,
+          8,
+          8,
           8,
           7,
           7,
+          6,
+          6,
           8,
+          7,
           8,
-          7,
-          6,
-          6,
-          6,
-          7,
-          7,
-          7,
           8,
           8,
           8,
@@ -4299,12 +4296,11 @@
           5
         ],
         "east": [
-          8,
           9,
           8,
           8,
           8,
-          8,
+          9,
           8,
           7,
           6,
@@ -4313,11 +4309,11 @@
           8,
           8,
           8,
-          8,
+          9,
           9,
           10,
           10,
-          9,
+          10,
           9,
           8,
           7,
@@ -4329,7 +4325,6 @@
           11,
           11,
           11,
-          11,
           10,
           10,
           9,
@@ -4342,7 +4337,7 @@
           11,
           12,
           13,
-          15,
+          14,
           15,
           15,
           14,
@@ -4353,12 +4348,11 @@
           9
         ],
         "central": [
-          10,
           11,
           10,
           10,
           10,
-          11,
+          10,
           10,
           9,
           8,
@@ -4385,7 +4379,7 @@
       "days": [
         {
           "date": "2026-12-11",
-          "low": 25,
+          "low": 26,
           "high": 34,
           "source": "blend",
           "weather": {
@@ -4397,8 +4391,8 @@
         },
         {
           "date": "2026-12-12",
-          "low": 29,
-          "high": 41,
+          "low": 30,
+          "high": 40,
           "source": "model",
           "weather": {
             "text": "Afternoon thundery showers",
@@ -4574,8 +4568,8 @@
     },
     {
       "targetDate": "2026-12-11",
-      "issuedAt": "2026-12-10T22:05:02.111665+08:00",
-      "low": 25,
+      "issuedAt": "2026-12-10T23:05:02.455184+08:00",
+      "low": 26,
       "high": 34,
       "official": false
     }
