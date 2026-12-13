@@ -1,28 +1,28 @@
 {
   "psi": {
     "date": "2026-12-13",
-    "updatedTimestamp": "2026-12-13T11:00:36+08:00",
-    "timestamp": "2026-12-13T11:00:00+08:00",
+    "updatedTimestamp": "2026-12-13T12:00:32+08:00",
+    "timestamp": "2026-12-13T12:00:00+08:00",
     "readings": {
       "psi_twenty_four_hourly": {
         "north": 33,
         "south": 32,
-        "west": 41,
-        "east": 36,
-        "central": 42
+        "west": 40,
+        "east": 37,
+        "central": 41
       },
       "no2_one_hour_max": {
-        "north": 17,
+        "north": 16,
         "south": 13,
-        "west": 7,
-        "east": 23,
-        "central": 11
+        "west": 8,
+        "east": 21,
+        "central": 8
       },
       "pm10_twenty_four_hourly": {
         "north": 17,
-        "south": 15,
+        "south": 14,
         "west": 27,
-        "east": 20,
+        "east": 21,
         "central": 21
       },
       "pm25_twenty_four_hourly": {
@@ -47,11 +47,11 @@
         "central": 1
       },
       "o3_eight_hour_max": {
-        "north": 29,
-        "south": 16,
-        "west": 8,
-        "east": 13,
-        "central": 14
+        "north": 33,
+        "south": 20,
+        "west": 12,
+        "east": 17,
+        "central": 18
       },
       "co_sub_index": {
         "north": 5,
@@ -61,25 +61,25 @@
         "central": 5
       },
       "o3_sub_index": {
-        "north": 12,
-        "south": 7,
-        "west": 3,
-        "east": 6,
-        "central": 6
+        "north": 14,
+        "south": 8,
+        "west": 5,
+        "east": 7,
+        "central": 7
       },
       "pm10_sub_index": {
         "north": 17,
-        "south": 15,
+        "south": 14,
         "west": 27,
-        "east": 20,
+        "east": 21,
         "central": 21
       },
       "pm25_sub_index": {
         "north": 33,
         "south": 32,
-        "west": 41,
-        "east": 36,
-        "central": 42
+        "west": 40,
+        "east": 37,
+        "central": 41
       },
       "so2_sub_index": {
         "north": 2,
@@ -92,14 +92,14 @@
   },
   "pm25": {
     "date": "2026-12-13",
-    "updatedTimestamp": "2026-12-13T11:00:36+08:00",
-    "timestamp": "2026-12-13T11:00:00+08:00",
+    "updatedTimestamp": "2026-12-13T12:00:32+08:00",
+    "timestamp": "2026-12-13T12:00:00+08:00",
     "readings": {
       "pm25_one_hourly": {
-        "north": 11,
-        "south": 7,
-        "west": 11,
-        "east": 11,
+        "north": 5,
+        "south": 6,
+        "west": 10,
+        "east": 8,
         "central": 4
       }
     }
@@ -199,16 +199,6 @@
   ],
   "history": {
     "psi": [
-      {
-        "timestamp": "2026-12-05T12:00:00+08:00",
-        "values": {
-          "central": 55,
-          "east": 54,
-          "north": 53,
-          "south": 52,
-          "west": 42
-        }
-      },
       {
         "timestamp": "2026-12-05T13:00:00+08:00",
         "values": {
@@ -2072,41 +2062,41 @@
       {
         "timestamp": "2026-12-13T07:00:00+08:00",
         "values": {
+          "central": 41,
+          "east": 37,
           "north": 32,
           "south": 37,
-          "west": 40,
-          "east": 37,
-          "central": 41
+          "west": 40
         }
       },
       {
         "timestamp": "2026-12-13T08:00:00+08:00",
         "values": {
+          "central": 41,
+          "east": 36,
           "north": 32,
           "south": 36,
-          "west": 40,
-          "east": 36,
-          "central": 41
+          "west": 40
         }
       },
       {
         "timestamp": "2026-12-13T09:00:00+08:00",
         "values": {
+          "central": 42,
+          "east": 35,
           "north": 32,
           "south": 35,
-          "west": 40,
-          "east": 35,
-          "central": 42
+          "west": 40
         }
       },
       {
         "timestamp": "2026-12-13T10:00:00+08:00",
         "values": {
+          "central": 43,
+          "east": 36,
           "north": 32,
           "south": 34,
-          "west": 41,
-          "east": 36,
-          "central": 43
+          "west": 41
         }
       },
       {
@@ -2118,19 +2108,19 @@
           "east": 36,
           "central": 42
         }
+      },
+      {
+        "timestamp": "2026-12-13T12:00:00+08:00",
+        "values": {
+          "north": 33,
+          "south": 32,
+          "west": 40,
+          "east": 37,
+          "central": 41
+        }
       }
     ],
     "pm25": [
-      {
-        "timestamp": "2026-12-05T12:00:00+08:00",
-        "values": {
-          "central": 5,
-          "east": 11,
-          "north": 5,
-          "south": 9,
-          "west": 6
-        }
-      },
       {
         "timestamp": "2026-12-05T13:00:00+08:00",
         "values": {
@@ -4040,61 +4030,71 @@
           "east": 11,
           "central": 4
         }
+      },
+      {
+        "timestamp": "2026-12-13T12:00:00+08:00",
+        "values": {
+          "north": 5,
+          "south": 6,
+          "west": 10,
+          "east": 8,
+          "central": 4
+        }
       }
     ]
   },
-  "generatedAt": "2026-12-13T11:05:02.667314+08:00",
-  "nextUpdateAt": "2026-12-13T12:05:00+08:00",
+  "generatedAt": "2026-12-13T12:05:03.089118+08:00",
+  "nextUpdateAt": "2026-12-13T13:05:00+08:00",
   "sources": {
-    "psi": {
-      "ok": true,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00"
-    },
     "pm25": {
       "ok": true,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00"
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00"
     },
     "news": {
       "ok": true,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00"
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00"
+    },
+    "psi": {
+      "ok": true,
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00"
     },
     "history_psi_2026-12-13": {
       "ok": true,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00"
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00"
     },
     "history_pm25_2026-12-13": {
       "ok": true,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00"
-    },
-    "history_pm25_2026-12-12": {
-      "ok": true,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00"
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00"
     },
     "history_psi_2026-12-12": {
       "ok": true,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00"
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00"
+    },
+    "history_pm25_2026-12-12": {
+      "ok": true,
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00"
     },
     "cna": {
       "ok": true,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00"
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00"
     },
     "advisories": {
       "ok": false,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00",
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00",
       "error": "HTTPError"
     },
     "forecast_weather": {
       "ok": true,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00"
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00"
     },
     "forecast_nea": {
       "ok": false,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00",
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00",
       "error": "ValueError"
     },
     "forecast_model": {
       "ok": true,
-      "checkedAt": "2026-12-13T11:05:02.667314+08:00"
+      "checkedAt": "2026-12-13T12:05:03.089118+08:00"
     }
   },
   "errors": [
@@ -4148,23 +4148,23 @@
   ],
   "forecast": {
     "targetDate": "2026-12-14",
-    "issuedAt": "2026-12-13T11:05:02.667314+08:00",
+    "issuedAt": "2026-12-13T12:05:03.089118+08:00",
     "psi": {
       "low": 27,
-      "high": 35
+      "high": 34
     },
     "regions": {
       "north": 29,
       "south": 27,
-      "east": 30,
+      "east": 31,
       "west": 33,
-      "central": 35
+      "central": 34
     },
     "confidence": "medium",
     "official": null,
     "trend": {
       "low": 23,
-      "high": 34,
+      "high": 33,
       "change24h": -4
     },
     "model": {
@@ -4217,7 +4217,6 @@
     },
     "hourly": {
       "times": [
-        "2026-12-13T12",
         "2026-12-13T13",
         "2026-12-13T14",
         "2026-12-13T15",
@@ -4258,7 +4257,6 @@
         "north": [
           4,
           4,
-          4,
           5,
           5,
           5,
@@ -4270,7 +4268,7 @@
           18,
           19,
           17,
-          14,
+          13,
           9,
           7,
           5,
@@ -4294,7 +4292,6 @@
           12
         ],
         "south": [
-          7,
           8,
           8,
           9,
@@ -4320,20 +4317,19 @@
           8,
           8,
           9,
-          8,
-          8,
-          8,
-          7,
+          9,
           8,
           8,
           7,
-          5,
-          5,
+          8,
+          8,
+          7,
+          6,
+          6,
           6
         ],
         "east": [
           8,
-          8,
           9,
           9,
           9,
@@ -4350,7 +4346,7 @@
           9,
           8,
           7,
-          6,
+          7,
           6,
           6,
           7,
@@ -4371,7 +4367,6 @@
         ],
         "west": [
           9,
-          9,
           10,
           11,
           11,
@@ -4382,12 +4377,12 @@
           9,
           10,
           10,
-          10,
+          11,
           11,
           10,
-          9,
+          10,
           8,
-          6,
+          7,
           6,
           5,
           5,
@@ -4396,7 +4391,7 @@
           8,
           9,
           10,
-          10,
+          11,
           10,
           10,
           10,
@@ -4408,7 +4403,6 @@
           8
         ],
         "central": [
-          9,
           10,
           10,
           10,
@@ -4452,7 +4446,7 @@
         {
           "date": "2026-12-14",
           "low": 27,
-          "high": 35,
+          "high": 34,
           "source": "blend",
           "weather": {
             "text": "Afternoon thundery showers",
@@ -4640,9 +4634,9 @@
     },
     {
       "targetDate": "2026-12-14",
-      "issuedAt": "2026-12-13T11:05:02.667314+08:00",
+      "issuedAt": "2026-12-13T12:05:03.089118+08:00",
       "low": 27,
-      "high": 35,
+      "high": 34,
       "official": false
     }
   ]
